@@ -1,0 +1,119 @@
+.admin-sidebar {
+    width: 250px;
+    background-color: #ffffff;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1040;
+    transition: transform 0.3s ease-in-out;
+    border-right: 1px solid #f0f0f0;
+}
+
+.sidebar-header {
+    min-height: 70px; /* Aligns with typical navbar height */
+}
+
+/* Logo Container Styling */
+.sidebar-logo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5.3px 10px;
+}
+
+.sidebar-logo a {
+    display: block;
+    width: 100%;
+    text-align: center;
+}
+
+.sidebar-logo img {
+    max-width: 100%;
+    max-height: 60px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    display: inline-block;
+}
+
+/* Navigation Links Styling */
+.admin-sidebar .nav-link {
+    color: #495057;
+    padding: 0.8rem 1rem;
+    transition: all 0.2s ease;
+}
+
+.admin-sidebar .nav-link:hover {
+    background-color: rgba(17, 152, 141, 0.05);
+    color: #11988d;
+}
+
+.admin-sidebar .nav-link.active {
+    background-color: #11988d;
+    color: #ffffff;
+}
+
+.admin-sidebar .w-20px {
+    width: 20px;
+}
+
+.admin-sidebar .fs-7 {
+    font-size: 0.75rem;
+}
+
+/* Responsiveness for Main Content */
+.main-content {
+    margin-left: 250px;
+    width: calc(100% - 250px);
+    transition: margin-left 0.3s ease-in-out, width 0.3s ease-in-out;
+    min-height: 100vh;
+}
+
+/* Mobile Sidebar & Content Handling */
+@media (max-width: 767.98px) {
+    .admin-sidebar {
+        transform: translateX(-100%);
+        box-shadow: 0 0 15px rgba(0,0,0,0.1) !important;
+    }
+    
+    .admin-sidebar.show {
+        transform: translateX(0);
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+    }
+}
+
+/* Mobile Backdrop Overlay */
+.sidebar-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1035;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+}
+
+.sidebar-backdrop.show {
+    opacity: 1;
+    visibility: visible;
+}
+
+.sidebar-menu .nav-link.active {
+    background-color: #11988d; 
+    color: #ffffff !important;
+    transition: all 0.3s ease;
+}
+
+.sidebar-menu .nav-link.active i {
+    color: #ffffff !important;
+}
+

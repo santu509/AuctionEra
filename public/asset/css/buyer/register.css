@@ -1,0 +1,275 @@
+:root {
+  --ae-teal: #007F8B;
+  --ae-teal-bright: #00b4c6;
+  --ae-teal-dark: #005a63;
+  --ae-navy: #0B2545;
+  --ae-dark-slate: #061527;
+  --ae-border: #e2e8f0;
+}
+
+body {
+  background-color: #eef2f7;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.text-teal {
+  color: var(--ae-teal) !important;
+}
+
+.cursor-pointer {
+  cursor: pointer;
+}
+
+.text-xs {
+  font-size: 0.72rem;
+}
+
+.tracking-wide {
+  letter-spacing: 1.5px;
+}
+
+/* Card Container */
+.auction-register-wrapper {
+  min-height: 100vh;
+}
+
+.glass-container {
+  background: #ffffff;
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px -15px rgba(11, 37, 69, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+/* Left Brand Panel */
+.live-preview-panel {
+  background: linear-gradient(145deg, var(--ae-dark-slate) 0%, var(--ae-navy) 60%, var(--ae-teal-dark) 100%);
+  color: #ffffff;
+  position: relative;
+}
+
+
+
+.preview-heading {
+  font-size: 1.65rem;
+  font-weight: 800;
+}
+
+.preview-subtext {
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* Feature Showcase */
+.feature-icon-box {
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  backdrop-filter: blur(8px);
+}
+
+.feature-item {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.feature-item:hover {
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(4px);
+}
+
+/* Role Segmented Pills */
+.segmented-role-control {
+  display: flex;
+  background: #f1f5f9;
+  border-radius: 14px;
+  padding: 5px;
+  position: relative;
+}
+
+.role-pill-input {
+  display: none;
+}
+
+.role-pill-label {
+  flex: 1;
+  text-align: center;
+  padding: 10px 0;
+  margin: 0;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: #64748b;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+.role-pill-input:checked + .role-pill-label {
+  color: #ffffff;
+  background-color: var(--ae-teal);
+  box-shadow: 0 4px 12px rgba(0, 127, 139, 0.25);
+}
+
+/* Circular Drag & Drop Zone */
+.upload-card-wrapper {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  border-radius: 16px;
+  transition: all 0.25s ease;
+}
+
+.upload-card-wrapper.dragover {
+  border-color: var(--ae-teal);
+  background: #e6f7f9;
+}
+
+.avatar-ring-drop {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.avatar-ring-drop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.drop-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.avatar-ring-drop:hover .drop-overlay {
+  opacity: 1;
+}
+
+/* Floating Form Inputs */
+.floating-group {
+  position: relative;
+}
+
+.custom-floating-input {
+  width: 100%;
+  padding: 14px 16px 14px 44px;
+  border: 1.5px solid var(--ae-border);
+  border-radius: 12px;
+  background-color: #fafbfc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.floating-label {
+  position: absolute;
+  left: 44px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 0.9rem;
+  pointer-events: none;
+  transition: all 0.2s ease;
+}
+
+.floating-icon {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94a3b8;
+  font-size: 0.95rem;
+  pointer-events: none;
+}
+
+.custom-floating-input:focus,
+.custom-floating-input:not(:placeholder-shown) {
+  background: #fff;
+  border-color: var(--ae-teal);
+  box-shadow: 0 0 0 3px rgba(0, 127, 139, 0.12);
+}
+
+.custom-floating-input:focus ~ .floating-label,
+.custom-floating-input:not(:placeholder-shown) ~ .floating-label {
+  top: 4px;
+  left: 42px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--ae-teal);
+  background: #fff;
+  padding: 0 4px;
+}
+
+.btn-toggle-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+/* Password Strength Bar */
+.password-meter-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 6px;
+}
+
+.meter-bar {
+  flex-grow: 1;
+  height: 4px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s, background-color 0.3s;
+}
+
+/* Submit Action Button */
+.btn-auction-action {
+  background: linear-gradient(135deg, var(--ae-teal) 0%, var(--ae-teal-bright) 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 14px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transition: all 0.3s;
+  box-shadow: 0 10px 22px -5px rgba(0, 127, 139, 0.4);
+}
+
+.btn-auction-action:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 26px -5px rgba(0, 127, 139, 0.5);
+  color: #ffffff;
+}

@@ -1,0 +1,104 @@
+:root {
+    --auction-navy: #0b1e36;
+    --auction-teal: #02848c;
+    --auction-teal-hover: #006e75;
+    --auction-gray-light: #f3f6f9;
+    --auction-border: #e2e8f0;
+}
+
+
+/* Logo Styling */
+.auction-brand-logo {
+    max-height: 48px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.2s ease;
+}
+
+.auction-brand-logo:hover {
+    transform: scale(1.03);
+}
+
+.auction-login-wrapper {
+    background-color: #f8fafc;
+    min-height: calc(100vh - 120px);
+}
+
+.auction-card {
+    background: #ffffff;
+    box-shadow: 0 10px 30px rgba(11, 30, 54, 0.08) !important;
+}
+
+.text-auction-dark {
+    color: var(--auction-navy) !important;
+}
+
+.text-auction-teal {
+    color: var(--auction-teal) !important;
+}
+
+.text-auction-teal:hover {
+    color: var(--auction-teal-hover) !important;
+}
+
+/* Hammer Badge */
+.auction-icon-badge {
+    width: 60px;
+    height: 60px;
+    background-color: rgba(2, 132, 140, 0.1);
+    color: var(--auction-teal);
+}
+
+/* User vs Admin Segmented Switcher (Match Reference) */
+.auction-role-switcher {
+    background-color: var(--auction-gray-light);
+    border: 1px solid var(--auction-border);
+}
+
+.role-btn {
+    border: none;
+    background: transparent;
+    color: #64748b;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 9px 16px;
+    border-radius: 6px;
+    transition: all 0.25s ease-in-out;
+}
+
+.role-btn:hover {
+    color: var(--auction-navy);
+}
+
+.role-btn.active {
+    background-color: var(--auction-teal) !important;
+    color: #ffffff !important;
+    box-shadow: 0 3px 8px rgba(2, 132, 140, 0.25);
+}
+
+/* Form Controls */
+.form-control:focus {
+    border-color: var(--auction-teal);
+    box-shadow: 0 0 0 0.2rem rgba(2, 132, 140, 0.15);
+}
+
+.form-check-input:checked {
+    background-color: var(--auction-teal);
+    border-color: var(--auction-teal);
+}
+
+/* Submit Button */
+.btn-auction-teal {
+    background-color: var(--auction-teal);
+    border-color: var(--auction-teal);
+    color: #ffffff;
+    transition: all 0.2s ease;
+}
+
+.btn-auction-teal:hover {
+    background-color: var(--auction-teal-hover);
+    border-color: var(--auction-teal-hover);
+    color: #ffffff;
+}
+
+

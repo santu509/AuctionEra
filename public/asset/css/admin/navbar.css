@@ -1,0 +1,56 @@
+/* Navbar Styling */
+.admin-navbar {
+    width: 100% !important;
+    height: 71px;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;  /* ডিফল্ট প্যাডিং বাতিল */
+    padding-right: 1.25rem !important;
+    position: sticky;
+    top: 0;
+    left: 0 !important;
+    z-index: 1010;
+    background-color: #ffffff;
+    box-sizing: border-box;
+}
+
+/* কন্টেইনারের ভেতরের অতিরিক্ত গাটার প্যাডিং সরানো */
+.admin-navbar .container-fluid {
+    padding-left: 1rem !important;  /* ভেতরের উপাদানগুলোর জন্য পরিষ্কার মার্জিন */
+    padding-right: 0 !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+}
+
+/* Custom Teal Colors */
+.text-teal {
+    color: #008080 !important;
+}
+
+.bg-teal {
+    background-color: #008080 !important;
+}
+
+.btn-outline-teal {
+    color: #008080;
+    border-color: #008080;
+}
+
+.btn-outline-teal:hover {
+    background-color: #008080;
+    border-color: #008080;
+    color: #ffffff;
+}
+
+/* Search Input Focus */
+.admin-navbar .form-control:focus {
+    border-color: #008080;
+    box-shadow: 0 0 0 0.15rem rgba(0, 128, 128, 0.2);
+}
+
+/* Dropdown Menu Style */
+.admin-navbar .dropdown-menu {
+    border-radius: 8px;
+    min-width: 180px;
+}

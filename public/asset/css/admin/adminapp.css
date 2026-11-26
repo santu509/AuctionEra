@@ -1,0 +1,86 @@
+:root {
+    --sidebar-width: 240px;
+    --teal-color: #008080;
+    --teal-light: #e6f2f2;
+}
+
+body {
+    background-color: #f8f9fa;
+    overflow-x: hidden;
+}
+
+/* Sidebar (Desktop View) */
+.sidebar {
+    width: var(--sidebar-width) !important;
+    min-width: var(--sidebar-width) !important;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1040;
+    background-color: #ffffff;
+    border-right: 1px solid #e9ecef;
+    transition: margin-left 0.3s ease, transform 0.3s ease;
+}
+
+/* Main Content Wrapper (Desktop View) */
+.main-wrapper {
+    margin-left: var(--sidebar-width);
+    width: calc(100% - var(--sidebar-width));
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    transition: margin-left 0.3s ease, width 0.3s ease;
+}
+
+/* Navbar */
+.admin-navbar {
+    width: 100% !important;
+    margin-left: 0 !important;
+    padding-left: 15px !important;
+    border-bottom: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
+
+/* Custom UI Utility Styles */
+.text-teal { color: var(--teal-color) !important; }
+.bg-teal, .btn-teal {
+    background-color: var(--teal-color) !important;
+    border-color: var(--teal-color) !important;
+    color: #ffffff !important;
+}
+.btn-teal:hover {
+    background-color: #006666 !important;
+    border-color: #006666 !important;
+}
+.bg-light-teal { background-color: var(--teal-light) !important; }
+.bg-light-danger { background-color: rgba(220, 53, 69, 0.1) !important; }
+.bg-light-warning { background-color: rgba(255, 193, 7, 0.15) !important; }
+.bg-light-success { background-color: rgba(255, 193, 7, 0.1) !important; }
+
+.icon-wrapper {
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+}
+
+.dashboard-card {
+    border-radius: 10px;
+}
+
+/* Mobile & Tablet Responsive Rules (Must stay at the bottom) */
+@media (max-width: 991.98px) {
+    .sidebar {
+        margin-left: calc(-1 * var(--sidebar-width)) !important;
+        box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    }
+    
+    .sidebar.show {
+        margin-left: 0 !important;
+    }
+    
+    .main-wrapper {
+        margin-left: 0 !important;
+        width: 100% !important;
+    }
+}

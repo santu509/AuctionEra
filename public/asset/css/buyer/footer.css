@@ -1,0 +1,97 @@
+:root {
+  --ae-primary: #007F8B;
+  --ae-primary-dark: #00606a;
+}
+
+/* ================= Footer Layout ================= */
+.ae-footer {
+  background-color: #07192e;
+  color: #94a3b8;
+  font-size: 0.92rem;
+  margin-top: auto;
+}
+
+.ae-footer a {
+  color: #94a3b8;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.ae-footer a:hover {
+  color: #ffffff;
+  padding-left: 4px;
+}
+
+/* ================= Footer Titles ================= */
+.ae-footer-heading {
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 1.05rem;
+  margin-bottom: 1.25rem;
+  position: relative;
+}
+
+.ae-footer-heading::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 36px;
+  height: 2px;
+  background-color: var(--ae-primary);
+  border-radius: 2px;
+}
+
+/* ================= Social Icons ================= */
+.ae-social-btn {
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff !important;
+  border-radius: 50%;
+  margin-right: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.ae-social-btn:hover {
+  background: var(--ae-primary);
+  padding-left: 0 !important;
+  transform: translateY(-2px);
+}
+
+/* ================= Newsletter Subscription ================= */
+.ae-newsletter .form-control {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  border-radius: 8px 0 0 8px;
+  font-size: 0.88rem;
+}
+
+.ae-newsletter .form-control:focus {
+  border-color: var(--ae-primary);
+  box-shadow: none;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.ae-newsletter .btn {
+  background-color: var(--ae-primary);
+  border-color: var(--ae-primary);
+  color: #ffffff;
+  border-radius: 0 8px 8px 0;
+}
+
+.ae-newsletter .btn:hover {
+  background-color: var(--ae-primary-dark);
+}
+
+/* ================= Copyright Bottom Bar ================= */
+.ae-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.25rem 0;
+  font-size: 0.85rem;
+}

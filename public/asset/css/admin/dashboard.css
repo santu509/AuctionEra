@@ -1,0 +1,53 @@
+/* Sidebar overlap fix for Main Content */
+.dashboard-main-content {
+    transition: margin-left 0.3s ease-in-out;
+    margin-left: 0;
+
+}
+
+@media (min-width: 768px) {
+    .dashboard-main-content {
+        margin-left: 250px; /* Apnar sidebar er width jodi alada hoy, tahole eta change korben */
+    }
+}
+
+/* Dashboard Main Content Custom Styles (Apnar ager CSS) */
+.dashboard-card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+    border-radius: 12px;
+}
+
+.dashboard-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .5rem 1rem rgba(0,0,0,.08) !important;
+}
+
+.icon-wrapper {
+    width: 65px;
+    height: 65px;
+    flex-shrink: 0;
+}
+
+/* Custom Background & Color Utilities */
+.bg-light-teal { background-color: rgba(17, 152, 141, 0.1); }
+.text-teal { color: #11988d !important; }
+
+.btn-teal { 
+    background-color: #11988d; 
+    border-color: #11988d; 
+    border-radius: 6px;
+}
+.btn-teal:hover { 
+    background-color: #0e7e75; 
+    border-color: #0e7e75; 
+    color: #fff;
+}
+
+.bg-light-danger { background-color: rgba(220, 53, 69, 0.1); }
+.bg-light-warning { background-color: rgba(255, 193, 7, 0.1); }
+.bg-light-success { background-color: rgba(25, 135, 84, 0.1); }
+
+/* Table padding for cleaner look */
+.table > :not(caption) > * > * {
+    padding: 1rem 0.5rem;
+}
